@@ -78,6 +78,8 @@ end
 # Blacking out animation
 #===============================================================================
 def pbStartOver(gameover = false)
+  pbBGMStop
+  pbMEPlay("TCG 08 Lost")
   $stats.blacked_out_count += 1
   $game_temp.game_over_time = System.uptime
   $game_temp.boss_controller = nil
@@ -129,6 +131,7 @@ def pbRespawnPoint
     $game_temp.game_over_time = nil
     $scene.transfer_player if $scene.is_a?(Scene_Map)
     $game_map.events.each_value {|e| e.tempSwitches.clear} # reset temp switches
+    pbAutoplayOnSave
     $game_map.refresh
   }
 end

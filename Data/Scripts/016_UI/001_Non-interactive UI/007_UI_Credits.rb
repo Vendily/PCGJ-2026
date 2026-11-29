@@ -35,8 +35,8 @@
 #==============================================================================
 class Scene_Credits
   # Backgrounds to show in credits. Found in Graphics/Titles/ folder
-  BACKGROUNDS_LIST       = ["credits1", "credits2", "credits3", "credits4", "credits5"]
-  BGM                    = "Credits"
+  BACKGROUNDS_LIST       = ["credits"]
+  BGM                    = "TCG 21 Hall of Honor"
   SCROLL_SPEED           = 40   # Pixels per second
   SECONDS_PER_BACKGROUND = 11
   TEXT_OUTLINE_COLOR     = Color.new(0, 0, 128, 255)
@@ -152,17 +152,6 @@ class Scene_Credits
             align = (k == 0) ? 2 : 0   # Right align : left align
             linewidth = (Graphics.width / 2) - 20
           end
-          credit_bitmap.font.color = TEXT_SHADOW_COLOR
-          credit_bitmap.draw_text(xpos, (j * 32) + 12, linewidth, 32, text, align)
-          credit_bitmap.font.color = TEXT_OUTLINE_COLOR
-          credit_bitmap.draw_text(xpos + 2, (j * 32) + 2, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos,     (j * 32) + 2, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos - 2, (j * 32) + 2, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos + 2, (j * 32) + 4, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos - 2, (j * 32) + 4, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos + 2, (j * 32) + 6, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos,     (j * 32) + 6, linewidth, 32, text, align)
-          credit_bitmap.draw_text(xpos - 2, (j * 32) + 6, linewidth, 32, text, align)
           credit_bitmap.font.color = TEXT_BASE_COLOR
           credit_bitmap.draw_text(xpos, (j * 32) + 4, linewidth, 32, text, align)
         end

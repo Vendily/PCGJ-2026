@@ -42,6 +42,7 @@ module OverworldAttacks
     if $game_temp.boss_controller&.check_player_attack?(event)
       $game_temp.boss_controller.register_hit(event,weapon)
     else
+      return if event.erased?
       damage = case weapon
                when :brush then 4
                when :bullet_seed then 1
@@ -52,6 +53,7 @@ module OverworldAttacks
       event.setVariable(hp)
       event.animation_id = 9
       if hp<=0
+        pbSEPlay("IMHIT_Damage")
         event.erase
         $game_map.need_refresh = true
         drop = get_random_drop

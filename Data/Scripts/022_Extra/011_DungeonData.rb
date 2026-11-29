@@ -79,8 +79,8 @@ GameData::Dungeon.register({
                   nil,nil,7,8,nil,nil,nil,nil,
                   nil,nil,5,nil,2,12,nil,nil,
                   nil,6,9,nil,2,15,12,nil,
-                  nil,5,2,12,nil,7,13,nil,
-                  nil,3,10,13,nil,7,9,nil,
+                  nil,5,2,12,nil,1,5,nil,
+                  nil,3,10,13,nil,6,9,nil,
                   nil,nil,2,11,14,9,nil,nil,
                   nil,nil,nil,nil,5,nil,nil,nil]
 })

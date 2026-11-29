@@ -22,7 +22,7 @@ def pbGivePickup(pickup)
   anim = PickupAnimation.new($game_player,sprintf("pickup_%s",pickup),Spriteset_Map.viewport)
   $scene.spriteset.addUserSprite(anim)
   $game_player.set_movement_type(:showing)
-  pbMEPlay("Key item get")
+  pbMEPlay("GSC 008 Obtained a Key Item!")
   pbWait(2.0)
   anim.dispose
   case pickup
@@ -72,7 +72,7 @@ def pbGiveTool(tool)
     anim = PickupAnimation.new($game_player,sprintf("pickup_%s",tool.id),Spriteset_Map.viewport)
     $scene.spriteset.addUserSprite(anim)
     $game_player.set_movement_type(:showing)
-    pbMEPlay("Key item get")
+    pbMEPlay("GSC 045 Received a TM!")
     pbWait(2.0)
     anim.dispose
     if index>=2

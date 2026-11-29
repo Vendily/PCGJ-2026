@@ -408,17 +408,27 @@ module Settings
   # automatically.
   def self.game_credits
     return [
-      _INTL("My Game by:"),
-      "Maruno",
+      _INTL("Pokémon Lost Muse by:"),
+      "Vendily",
       "",
-      _INTL("Also involved were:"),
-      "A. Lee Uss<s>Anne O'Nymus",
-      "Ecksam Pell<s>Jane Doe",
-      "Joe Dan<s>Nick Nayme",
-      "Sue Donnim<s>",
+      _INTL("Title Font"),
+      "Piacarrot",
       "",
-      _INTL("Special thanks to:"),
-      "Pizza"
+      _INTL("Title Smeargle:"),
+      "Edited Pokémon Global Link artwork",
+      "",
+      _INTL("Other Sprites from:"),
+      "Legend of Zelda:",
+      "Link's Awakening",
+      "Oracle of Seasons",
+      "Oracle of Ages",
+      "",
+      _INTL("Scripts"),
+      "Hollow_Ego",
+      "Poccil (Peter O.)",
+      "",
+      _INTL("BGM and ME:"),
+      "ENLS's Pre-Looped Music Library"
     ]
   end
 end
