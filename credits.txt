@@ -1,0 +1,55 @@
+Pokémon Lost Muse
+By Vendily
+
+Pokémon Essentials" was created by:
+Flameguru, Poccil (Peter O.), Maruno
+
+With contributions from:
+AvatarMonkeyKirby, Boushy, Brother1440, FL., Genzai Kawakami, Golisopod User,
+help-14, IceGod64, Jacob O. Wobbrock, KitsuneKouta, Lisa Anthony, Luka S.J.,
+Marin, MiDas Mike, Near Fantastica, PinkMan, Popper, Rataime, Savordez,
+SoundSpawn, the__end, Venom12, Wachunga, and everyone else who helped out
+
+"mkxp-z" by:
+Roza
+Based on MKXP by Ancurio et al.
+
+===== TILES & GRAPHICS =====
+Titlescreen Font Graphics by Piacarrot
+https://www.deviantart.com/piacarrot/art/GSC-Title-Font-657082593
+
+All the dungeon tiles are from Link's Awakening (generally pulling from the GB version of the tiles and my own screenshots in BGB)
+The Pause Menu is mostly Link's Awakening, with some assets from Oracle of Seasons/Oracle of Ages
+The HUD edited from Oracle of Seasons/Oracle of Ages to change the button labels
+
+The other pokemon overworlds are from Escape from Dream World's Resource Pack.
+https://eeveeexpo.com/resources/416/
+But that was still me
+
+The title smeargle is Global Link Art, flattened to 4 colours
+https://archives.bulbagarden.net/wiki/File:235Smeargle_Dream.png
+
+=====  SCRIPTS   =====
+Gen 2 Style Dark Maps by Hollow_Ego (referenced, not used directly)
+https://eeveeexpo.com/resources/599/
+Bitmap Font by Poccil (Peter O.)
+http://www.hbgames.org/forums/viewtopic.php?f=11&t=52430
+Edited to reuse as many methods shared with Essentials as possible
+
+=====  AUDIO   =====
+ENLS’s Pre-Looped Music Library
+
+
+I made:
+- The player sprites
+- The boss sprite
+- The miniboss sprite
+- The Meloetta sprite
+- All the face sprites
+- The pinneedle projectile sprite
+
+I edited:
+- Basically every sprite involved had a palette adjustment of some sort
+- The brush is an edited wand from the GB/C Zelda games
+- Protect is an edited shield (designed to reference PMD)
+- Bullet Seed uses the Subrosian currency icon from Oracle of Seasons
